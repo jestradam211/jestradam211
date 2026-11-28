@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola, soy Jesús Estrada Machacón 👋
 
-<!--
-**jestradam211/jestradam211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy una persona apasionada por los **deportes, los autos y la música**.
+Me gusta aprender cosas nuevas, compartir intereses y mantenerme activo.
 
-Here are some ideas to get you started:
+## Intereses
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚽ Deportes y actividad física
+- 🏎️ Autos y movilidad
+- 🎵 Música
+- 🌱 Aprendizaje continuo
+
+## Objetivo
+
+Seguir construyendo proyectos, desarrollando mis habilidades y aprendiendo a través
+de nuevas experiencias.
+
+---
+
+<div align="center">
+
+Gracias por visitar mi perfil.
+
+</div>
